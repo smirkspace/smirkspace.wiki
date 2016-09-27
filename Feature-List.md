@@ -1,6 +1,6 @@
-- Feature name: Where did you park your car?
-- Description: A Google map in which one could locate where he/she parks the family car.
-- Requires: Adding logic to the server, working with Google maps API, adding client side support.
-- Due: Milestone 2 (BETA).
-- Status: Server side ready, other parts are missing.
-- Time Estimation: 12 hours.
+- Feature name: 
+- Description: 
+- Requires: 
+- Due: 
+- Status: 
+- Time Estimation: 
