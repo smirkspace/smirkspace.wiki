@@ -8,11 +8,7 @@ API Integration for text chat (40 hr)
 
 Splash page (8 hr)
 
-Dashboard page: a set of spaces(12 hr)
-
 Space page: a single space showcase (12 hr)
-
-User accounts (15 hr)
 
 ### Milestone 2:
 
