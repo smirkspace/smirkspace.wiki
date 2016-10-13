@@ -1,8 +1,8 @@
 ### Milestone 1: 
 
-Login/Logout form (10 hr)
+Login form & User Accounts (20 hr)
 
-Email Authentication (5 hr)
+Email Authentication (10 hr)
 
 API Integration for text chat (40 hr)
 
