@@ -1,33 +1,28 @@
 ### Milestone 1: 
 
-Login form & User Accounts (20 hr)
+Sign-Up/Login Forms
 
-Email Authentication (10 hr)
+User Accounts/Email Authentication
 
-API Integration for text chat (40 hr)
+Splash Page
 
-Splash page (8 hr)
-
-Space page: a single space showcase (12 hr)
+Link to 3rd-Party Text Chat
 
 ### Milestone 2:
 
-Database Architecture (40 hr)
+“Space” Page
 
-API Integration for Video chat (40 hr)
+Integrate Text Chat
 
-Additional set of spaces (20 hr)
+Implement Video Chat
 
-UI enhancement (10 hr)
+Dashboard Page
 
-Server setup (20 hr)
+Additional “Spaces”
 
 ### Milestone 3:
 
-User experience and UI improvement (10 hr)
+User Profiles
 
-Additional set of spaces (10 hr)
+Ability to “Friend”
 
-Friending button (10 hr)
-
-Personal profile (10 hr)
