@@ -1,1 +1,1 @@
-![Survey](https://docs.google.com/uc?id=0Bwm6BkzE8IznVkxjd1Mwai00ZzA)
+![Survey](https://docs.google.com/uc?id=0Bwm6BkzE8Izna2tfTFYyZGRxcWM)
