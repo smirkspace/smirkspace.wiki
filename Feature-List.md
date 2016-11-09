@@ -20,8 +20,6 @@ Dashboard Page (12 hours)
 
 User Profiles (30 hours)
 
-Ability to “Friend” (15 hours)
+Additional “Spaces” + Blurbs (20 hours)
 
-Additional “Spaces” (20 hours)
 
-"New User" Guide (10 hours)
