@@ -12,7 +12,7 @@ Link to 3rd-Party Text Chat (20 hours)
 
 “Space” Page (15 hours)
 
-Integrate Text Chat (4 hours)
+Integrate Text Chat (20 hours)
 
 Dashboard Page (12 hours)
 
