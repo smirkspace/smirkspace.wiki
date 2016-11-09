@@ -26,5 +26,6 @@ User Profiles (30 hours)
 
 Ability to “Friend” (8 hours)
 
-Additional Spaces 
+Additional Spaces (20 hours) 
 
+New User Guide (10 hours)
