@@ -26,3 +26,5 @@ User Profiles (30 hours)
 
 Ability to “Friend” (8 hours)
 
+Additional Spaces 
+
