@@ -22,4 +22,6 @@ User Profiles (30 hours)
 
 Additional “Spaces” + Blurbs (20 hours)
 
+Improve experience for first time users (UI enhancement)
+
 
