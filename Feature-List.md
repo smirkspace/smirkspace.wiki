@@ -18,10 +18,13 @@ Dashboard Page (12 hours)
 
 ### Milestone 3:
 
-User Profiles (30 hours)
-
 Additional “Spaces” + Blurbs (20 hours)
 
-Improve experience for first time users (UI enhancement)
+Adding analytics (5 hours)
 
+Implementing a "New user" guided tour (10 hours)
+
+UI enhancements and UX improvement e.g. fonts, buttons, footer (15 hours)
+
+Conducting user study on the new system (20 hours)
 
