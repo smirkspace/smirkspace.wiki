@@ -22,9 +22,9 @@ Additional “Spaces” + Blurbs (20 hours)
 
 Adding analytics (5 hours)
 
-Implementing a "New user" guided tour (10 hours)
+Implementing a "New user" guided tour (25 hours)
 
-UI enhancements and UX improvement e.g. fonts, buttons, footer (15 hours)
+UI enhancements and UX improvement e.g. fonts, buttons, footer (25 hours)
 
 Conducting user study on the new system (20 hours)
 
