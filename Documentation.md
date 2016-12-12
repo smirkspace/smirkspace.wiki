@@ -1,1 +1,1 @@
-Here will be a link to our documentation.
+###[Project Specification](https://docs.google.com/document/d/1P1ccRVUeOMVhKdLuSvfre4iO-y3VclCPAsA8agDqqF8/edit?usp=sharing)###
